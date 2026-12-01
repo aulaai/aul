@@ -1,1064 +1,1267 @@
-color: var(--primary);
-border: 1px solid rgba(56, 189, 248, 0.3);
-padding: 3px 9px;
-border-radius: 999px;
-font-size: 0.68rem;
-font-weight: 700;
-text-transform: uppercase;
-margin-left: 6px;
-}
-​.nav-steps {
-display: flex;
-align-items: center;
-gap: 6px;
-background: rgba(15, 22, 40, 0.6);
-border: 1px solid var(--border-subtle);
-padding: 4px;
-border-radius: 999px;
-}
-​.nav-steps a {
-color: var(--text-muted);
-text-decoration: none;
-font-size: 0.8rem;
-font-weight: 700;
-width: 34px;
-height: 34px;
-display: flex;
-align-items: center;
-justify-content: center;
-border-radius: 50%;
-transition: all 0.2s ease;
-}
-​.nav-steps a:hover, .nav-steps a.active {
-color: var(--primary);
-background: rgba(56, 189, 248, 0.15);
-box-shadow: 0 0 10px rgba(56, 189, 248, 0.1);
-}
-​.nav-right {
-display: flex;
-align-items: center;
-gap: 12px;
-}
-​.btn-nav {
-background: rgba(255, 255, 255, 0.05);
-border: 1px solid var(--border-subtle);
-color: var(--text-main);
-padding: 8px 16px;
-border-radius: 999px;
-font-size: 0.82rem;
-font-weight: 600;
-text-decoration: none;
-transition: all 0.2s ease;
-}
-​.btn-nav:hover {
-background: rgba(255, 255, 255, 0.1);
-border-color: var(--primary);
-}
-​.btn-lang {
-background: rgba(56, 189, 248, 0.12);
-border: 1px solid rgba(56, 189, 248, 0.3);
-color: var(--primary);
-padding: 8px 16px;
-border-radius: 999px;
-font-size: 0.82rem;
-font-weight: 700;
-cursor: pointer;
-font-family: inherit;
-transition: all 0.2s ease;
-}
-​.btn-lang:hover {
-background: var(--primary);
-color: var(--bg-dark);
-box-shadow: 0 0 14px rgba(56, 189, 248, 0.3);
-}
-​/* Hero */
-.hero {
-max-width: 900px;
-margin: 50px auto 30px;
-text-align: center;
-padding: 0 24px;
-}
-​.hero-badge {
-display: inline-flex;
-align-items: center;
-gap: 6px;
-background: rgba(45, 212, 191, 0.08);
-border: 1px solid rgba(45, 212, 191, 0.25);
-color: var(--secondary);
-padding: 6px 14px;
-border-radius: 999px;
-font-size: 0.78rem;
-font-weight: 700;
-margin-bottom: 16px;
-text-transform: uppercase;
-letter-spacing: 0.05em;
-}
-​.hero h2 {
-font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-font-weight: 800;
-margin-bottom: 12px;
-background: linear-gradient(to right, #ffffff, #93c5fd, #2dd4bf);
--webkit-background-clip: text;
--webkit-text-fill-color: transparent;
-}
-​.hero p {
-color: var(--text-muted);
-font-size: 1rem;
-max-width: 680px;
-margin: 0 auto;
-}
-​/* Steps Layout */
-.showcase-container {
-max-width: 1240px;
-margin: 0 auto;
-padding: 20px 24px 80px;
-display: flex;
-flex-direction: column;
-gap: 40px;
-}
-​.step-card {
-background: var(--bg-panel);
-border: 1px solid var(--border-subtle);
-border-radius: var(--radius-xl);
-padding: 36px;
-display: grid;
-grid-template-columns: 1.1fr 1.3fr;
-gap: 36px;
-align-items: center;
-box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
-position: relative;
-overflow: hidden;
-transition: border-color 0.4s ease, box-shadow 0.4s ease;
-}
-​.step-card::before {
-content: "";
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 3px;
-background: linear-gradient(to right, var(--primary), var(--secondary));
-opacity: 0.4;
-transition: opacity 0.3s ease;
-}
-​.step-card:hover {
-border-color: var(--border-glow);
-box-shadow: 0 30px 70px rgba(56, 189, 248, 0.08), 0 10px 30px rgba(0, 0, 0, 0.5);
-}
-​.step-card:hover::before {
-opacity: 1;
-}
-​.step-card:nth-child(even) .media-container {
-order: -1;
-}
-​/* Left Info Column */
-.info-col {
-display: flex;
-flex-direction: column;
-gap: 16px;
-}
-​.step-badge-row {
-display: flex;
-align-items: center;
-gap: 10px;
-}
-​.step-num {
-background: var(--primary-glow);
-color: var(--primary);
-border: 1px solid var(--border-glow);
-font-size: 0.75rem;
-font-weight: 800;
-padding: 4px 12px;
-border-radius: 999px;
-letter-spacing: 0.05em;
-}
-​.step-tagline {
-font-size: 0.75rem;
-color: var(--secondary);
-font-weight: 600;
-background: rgba(45, 212, 191, 0.08);
-padding: 4px 10px;
-border-radius: 6px;
-}
-​.step-title {
-font-size: 1.85rem;
-font-weight: 800;
-color: var(--text-main);
-letter-spacing: -0.01em;
-}
-​.step-desc {
-color: var(--text-muted);
-font-size: 0.98rem;
-line-height: 1.6;
-}
-​.tag-grid {
-display: flex;
-flex-wrap: wrap;
-gap: 8px;
-margin-top: 6px;
-}
-​.tag-item {
-font-size: 0.78rem;
-font-weight: 600;
-color: #bae6fd;
-background: rgba(56, 189, 248, 0.06);
-border: 1px solid rgba(56, 189, 248, 0.15);
-padding: 6px 14px;
-border-radius: 999px;
-display: flex;
-align-items: center;
-gap: 6px;
-}
-​.tag-item::before {
-content: "✓";
-color: var(--secondary);
-font-weight: 800;
-}
-​/* Interaction Info Bar */
-.interactive-badge-bar {
-margin-top: 14px;
-display: flex;
-align-items: center;
-gap: 10px;
-font-size: 0.75rem;
-color: var(--text-muted);
-background: rgba(255, 255, 255, 0.02);
-border: 1px solid var(--border-subtle);
-padding: 8px 14px;
-border-radius: 10px;
-}
-​.interactive-badge-bar svg {
-width: 14px;
-height: 14px;
-color: var(--primary);
-}
-​/* Media 3D Showcase Column */
-.media-container {
-background: #090e1a;
-border: 1px solid rgba(255, 255, 255, 0.05);
-border-radius: var(--radius-lg);
-overflow: hidden;
-position: relative;
-aspect-ratio: 16 / 9;
-box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8), 0 10px 30px rgba(0, 0, 0, 0.4);
-display: flex;
-flex-direction: column;
-perspective: 1000px;
-}
-​.interactive-3d-scene {
-width: 100%;
-height: 100%;
-position: relative;
-overflow: hidden;
-cursor: grab;
-display: flex;
-align-items: center;
-justify-content: center;
-transform-style: preserve-3d;
-transition: transform 0.1s ease-out;
-}
-​.interactive-3d-scene:active {
-cursor: grabbing;
-}
-​.interactive-3d-scene img {
-width: 100%;
-height: 100%;
-object-fit: cover;
-pointer-events: none;
-user-select: none;
-transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
-}
-​/* Floating UI Overlays */
-.scene-overlay-top {
-position: absolute;
-top: 14px;
-left: 14px;
-right: 14px;
-display: flex;
-justify-content: space-between;
-pointer-events: none;
-z-index: 10;
-}
-​.pill-indicator {
-background: rgba(15, 22, 40, 0.75);
-backdrop-filter: blur(8px);
-border: 1px solid rgba(56, 189, 248, 0.25);
-color: #fff;
-padding: 5px 12px;
-border-radius: 999px;
-font-size: 0.68rem;
-font-weight: 700;
-letter-spacing: 0.04em;
-display: flex;
-align-items: center;
-gap: 6px;
-}
-​.pill-indicator span {
-width: 6px;
-height: 6px;
-background: var(--secondary);
-border-radius: 50%;
-box-shadow: 0 0 8px var(--secondary);
-animation: pulseGlow 1.5s infinite alternate;
-}
-​@keyframes pulseGlow {
-0% { opacity: 0.4; }
-100% { opacity: 1; }
-}
-​.badge-3d-mode {
-background: rgba(56, 189, 248, 0.15);
-border: 1px solid var(--primary);
-color: var(--primary);
-padding: 4px 10px;
-border-radius: 999px;
-font-size: 0.65rem;
-font-weight: 800;
-display: flex;
-align-items: center;
-gap: 4px;
-}
-​/* Bottom Control Bar on Media */
-.scene-control-bar {
-position: absolute;
-bottom: 12px;
-left: 12px;
-right: 12px;
-background: rgba(10, 15, 29, 0.85);
-backdrop-filter: blur(10px);
-border: 1px solid rgba(255, 255, 255, 0.06);
-border-radius: 12px;
-padding: 10px 14px;
-display: flex;
-align-items: center;
-justify-content: space-between;
-gap: 12px;
-z-index: 10;
-pointer-events: auto;
-}
-​.control-label {
-font-size: 0.7rem;
-font-weight: 700;
-color: var(--text-muted);
-display: flex;
-align-items: center;
-gap: 6px;
-}
-​.control-slider-container {
-flex-grow: 1;
-display: flex;
-align-items: center;
-gap: 10px;
-}
-​.scene-slider {
-flex-grow: 1;
--webkit-appearance: none;
-appearance: none;
-height: 4px;
-background: rgba(255, 255, 255, 0.15);
-border-radius: 2px;
-outline: none;
-cursor: pointer;
-}
-​.scene-slider::-webkit-slider-thumb {
--webkit-appearance: none;
-appearance: none;
-width: 14px;
-height: 14px;
-border-radius: 50%;
-background: var(--primary);
-box-shadow: 0 0 10px var(--primary);
-cursor: pointer;
-border: 2px solid #fff;
-}
-​.btn-reset-view {
-background: rgba(255, 255, 255, 0.08);
-border: 1px solid rgba(255, 255, 255, 0.1);
-color: var(--text-main);
-padding: 4px 10px;
-border-radius: 6px;
-font-size: 0.65rem;
-font-weight: 700;
-cursor: pointer;
-transition: all 0.2s ease;
-}
-​.btn-reset-view:hover {
-background: rgba(56, 189, 248, 0.15);
-border-color: var(--primary);
-color: var(--primary);
-}
-​/* Fallback image style */
-.img-fallback {
-display: none;
-width: 100%;
-height: 100%;
-flex-direction: column;
-align-items: center;
-justify-content: center;
-background: radial-gradient(circle at center, #111a30, #060a12);
-padding: 24px;
-text-align: center;
-}
-​.img-fallback code {
-margin-top: 8px;
-background: rgba(56, 189, 248, 0.15);
-color: var(--primary);
-padding: 4px 10px;
-border-radius: 6px;
-font-size: 0.82rem;
-}
-​/* About Section */
-.about-section {
-max-width: 1240px;
-margin: 40px auto 80px;
-padding: 0 24px;
-}
-​.about-card {
-background: linear-gradient(135deg, #0e1628, #131d36);
-border: 1px solid var(--border-glow);
-border-radius: var(--radius-xl);
-padding: 48px 40px;
-position: relative;
-overflow: hidden;
-box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
-}
-​.about-card::before {
-content: "";
-position: absolute;
-top: -100px;
-right: -100px;
-width: 300px;
-height: 300px;
-background: radial-gradient(circle, rgba(56, 189, 248, 0.08), transparent 70%);
-pointer-events: none;
-}
-​.about-grid {
-display: grid;
-grid-template-columns: 1.1fr 1.9fr;
-gap: 40px;
-align-items: center;
-}
-​.about-left span {
-color: var(--secondary);
-font-weight: 700;
-font-size: 0.8rem;
-text-transform: uppercase;
-letter-spacing: 0.06em;
-}
-​.about-left h2 {
-font-size: 2.1rem;
-font-weight: 800;
-margin: 8px 0 16px;
-line-height: 1.2;
-}
-​.about-left p {
-color: var(--text-muted);
-font-size: 0.98rem;
-line-height: 1.65;
-}
-​.pillars-container {
-display: grid;
-grid-template-columns: repeat(3, 1fr);
-gap: 16px;
-}
-​.pillar-card {
-background: rgba(7, 11, 22, 0.55);
-border: 1px solid var(--border-subtle);
-border-radius: var(--radius-lg);
-padding: 22px;
-transition: transform 0.3s ease, border-color 0.3s ease;
-}
-​.pillar-card:hover {
-transform: translateY(-3px);
-border-color: var(--primary);
-}
-​.pillar-card h3 {
-font-size: 1.05rem;
-font-weight: 700;
-color: var(--primary);
-margin-bottom: 8px;
-}
-​.pillar-card p {
-font-size: 0.88rem;
-color: var(--text-muted);
-line-height: 1.5;
-}
-​/* Footer */
-footer {
-border-top: 1px solid var(--border-subtle);
-padding: 30px 24px;
-text-align: center;
-color: var(--text-muted);
-font-size: 0.85rem;
-}
-​@media (max-width: 960px) {
-.step-card {
-grid-template-columns: 1fr;
-padding: 24px;
-}
-.step-card:nth-child(even) .media-container {
-order: 0;
-}
-.about-grid {
-grid-template-columns: 1fr;
-gap: 24px;
-}
-.pillars-container {
-grid-template-columns: 1fr;
-}
-}
-</style>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula AI — How It Works | Interactive Classroom Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #070b16;
+      --bg-panel: #0e1628;
+      --bg-panel-hover: #131d36;
+      --border-subtle: rgba(148, 163, 184, 0.12);
+      --border-glow: rgba(56, 189, 248, 0.35);
+      --primary: #38bdf8;
+      --primary-glow: rgba(56, 189, 248, 0.16);
+      --secondary: #2dd4bf;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --radius-lg: 18px;
+      --radius-xl: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 30%, rgba(45, 212, 191, 0.07), transparent 40%);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    html[dir="rtl"] body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 11, 22, 0.85);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(45, 212, 191, 0.2));
+      border: 1px solid var(--border-glow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-logo svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: var(--primary);
+      stroke-width: 2;
+    }
+
+    .brand-info h1 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+    }
+
+    .brand-info span {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .badge-mvp {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--primary);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-left: 6px;
+    }
+
+    .nav-steps {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 22, 40, 0.6);
+      border: 1px solid var(--border-subtle);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .nav-steps a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: all 0.2s ease;
+    }
+
+    .nav-steps a:hover,
+    .nav-steps a.active {
+      color: var(--primary);
+      background: rgba(56, 189, 248, 0.15);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.1);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-nav {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-nav:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--primary);
+    }
+
+    .btn-lang {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--primary);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+
+    .btn-lang:hover {
+      background: var(--primary);
+      color: var(--bg-dark);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.3);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 900px;
+      margin: 50px auto 30px;
+      text-align: center;
+      padding: 0 24px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(45, 212, 191, 0.08);
+      border: 1px solid rgba(45, 212, 191, 0.25);
+      color: var(--secondary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+      background: linear-gradient(to right, #ffffff, #93c5fd, #2dd4bf);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Steps Layout */
+    .showcase-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px 24px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .step-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.1fr 1.3fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .step-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(to right, var(--primary), var(--secondary));
+      opacity: 0.4;
+      transition: opacity 0.3s ease;
+    }
+
+    .step-card:hover {
+      border-color: var(--border-glow);
+      box-shadow: 0 30px 70px rgba(56, 189, 248, 0.08), 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .step-card:hover::before {
+      opacity: 1;
+    }
+
+    .step-card:nth-child(even) .media-container {
+      order: -1;
+    }
+
+    /* Left Info Column */
+    .info-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .step-badge-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-num {
+      background: var(--primary-glow);
+      color: var(--primary);
+      border: 1px solid var(--border-glow);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+    }
+
+    .step-tagline {
+      font-size: 0.75rem;
+      color: var(--secondary);
+      font-weight: 600;
+      background: rgba(45, 212, 191, 0.08);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .step-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.01em;
+    }
+
+    .step-desc {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+
+    .tag-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .tag-item {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.06);
+      border: 1px solid rgba(56, 189, 248, 0.15);
+      padding: 6px 14px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tag-item::before {
+      content: "✓";
+      color: var(--secondary);
+      font-weight: 800;
+    }
+
+    /* Interaction Info Bar */
+    .interactive-badge-bar {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 14px;
+      border-radius: 10px;
+    }
+
+    .interactive-badge-bar svg {
+      width: 14px;
+      height: 14px;
+      color: var(--primary);
+    }
+
+    /* Media 3D Showcase Column */
+    .media-container {
+      background: #090e1a;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 16 / 9;
+      box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8), 0 10px 30px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      perspective: 1000px;
+    }
+
+    .interactive-3d-scene {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      cursor: grab;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+      transition: transform 0.1s ease-out;
+    }
+
+    .interactive-3d-scene:active {
+      cursor: grabbing;
+    }
+
+    .interactive-3d-scene img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      user-select: none;
+      transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* Floating UI Overlays */
+    .scene-overlay-top {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .pill-indicator {
+      background: rgba(15, 22, 40, 0.75);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill-indicator span {
+      width: 6px;
+      height: 6px;
+      background: var(--secondary);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--secondary);
+      animation: pulseGlow 1.5s infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { opacity: 0.4; }
+      100% { opacity: 1; }
+    }
+
+    .badge-3d-mode {
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.65rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Bottom Control Bar on Media */
+    .scene-control-bar {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      background: rgba(10, 15, 29, 0.85);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 10;
+      pointer-events: auto;
+    }
+
+    .control-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .control-slider-container {
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .scene-slider {
+      flex-grow: 1;
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 2px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .scene-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 10px var(--primary);
+      cursor: pointer;
+      border: 2px solid #fff;
+    }
+
+    .btn-reset-view {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-main);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-reset-view:hover {
+      background: rgba(56, 189, 248, 0.15);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Fallback image style */
+    .img-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #111a30, #060a12);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .img-fallback code {
+      margin-top: 8px;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+    }
+
+    /* About Section */
+    .about-section {
+      max-width: 1240px;
+      margin: 40px auto 80px;
+      padding: 0 24px;
+    }
+
+    .about-card {
+      background: linear-gradient(135deg, #0e1628, #131d36);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-xl);
+      padding: 48px 40px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+    }
+
+    .about-card::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.08), transparent 70%);
+      pointer-events: none;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-left span {
+      color: var(--secondary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .about-left h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      margin: 8px 0 16px;
+      line-height: 1.2;
+    }
+
+    .about-left p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.65;
+    }
+
+    .pillars-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .pillar-card {
+      background: rgba(7, 11, 22, 0.55);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+    }
+
+    .pillar-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 30px 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 960px) {
+      .step-card {
+        grid-template-columns: 1fr;
+        padding: 24px;
+      }
+      .step-card:nth-child(even) .media-container {
+        order: 0;
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .pillars-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-​<!-- Header -->
-<header>
-<div class="nav-container">
-<a href="#" class="brand">
-<div class="brand-logo">
-<svg viewBox="0 0 24 24">
-<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-</svg>
-</div>
-<div class="brand-info">
-<h1>Aula AI <span class="badge-mvp">ALPHA</span></h1>
-<span data-i18n="tagline">AI & 3D Smart Classroom SaaS • Built in Oman</span>
-</div>
-</a>
-​<nav class="nav-steps">
-<a href="#step-1" class="active">01</a>
-<a href="#step-2">02</a>
-<a href="#step-3">03</a>
-<a href="#step-4">04</a>
-<a href="#step-5">05</a>
-<a href="#step-6">06</a>
-</nav>
-​<div class="nav-right">
-<a href="#about" class="btn-nav" data-i18n="navAbout">About Company</a>
-<button class="btn-lang" onclick="toggleLanguage()">عربي</button>
-</div>
-</div>
-</header>
-​<!-- Hero Section -->
-<section class="hero">
-<div class="hero-badge" data-i18n="heroBadge">Interactive 6-Step MVP Showcase</div>
-<h2 data-i18n="heroTitle">Aula AI Classroom Experience</h2>
-<p data-i18n="heroSubtitle">Explore how Aula AI connects smart displays and student devices into an interactive, distraction-free 3D learning journey.</p>
-</section>
-​<!-- Main Steps Showcase -->
-<main class="showcase-container">
-​<!-- STEP 01 -->
-<article class="step-card" id="step-1">
-<div class="info-col">
-<div class="step-badge-row">
-<span class="step-num">01</span>
-<span class="step-tagline" data-i18n="s1Tag">Instant Classroom Authentication</span>
-</div>
-<h3 class="step-title" data-i18n="s1Title">Smart Entry</h3>
-<p class="step-desc" data-i18n="s1Desc">
-The student scans the QR code displayed on the classroom smart screen with their smartphone to log in instantly using their academic ID—eliminating manual attendance delays.
-</p>
-<div class="tag-grid">
-<span class="tag-item" data-i18n="s1T1">1-Second QR Scan</span>
-<span class="tag-item" data-i18n="s1T2">Academic ID Sync</span>
-<span class="tag-item" data-i18n="s1T3">Zero Password Friction</span>
-</div>
-<div class="interactive-badge-bar">
-<svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
-<span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
-</div>
-</div>
-<div class="media-container">
-<div class="scene-overlay-top">
-<div class="pill-indicator"><span></span> Aula AI • Step 01</div>
-<div class="badge-3d-mode">3D INTERACTIVE</div>
-</div>
-<div class="interactive-3d-scene" data-step="1">
-<img src="step1.png" alt="Smart Entry" onerror="imgError(this, 'step1.png')" />
-<div class="img-fallback">
-<span data-i18n="missingImg">Image file needed in repo:</span>
-<code>step1.png</code>
-</div>
-</div>
-<div class="scene-control-bar">
-<div class="control-label">
-<svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
-<span data-i18n="rotateLabel">Rotate 3D Scene</span>
-</div>
-<div class="control-slider-container">
-<input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="1" />
-</div>
-<button class="btn-reset-view" data-step="1" data-i18n="reset">Reset View</button>
-</div>
-</div>
-</article>
-​<!-- STEP 02 -->
-<article class="step-card" id="step-2">
-<div class="info-col">
-<div class="step-badge-row">
-<span class="step-num">02</span>
-<span class="step-tagline" data-i18n="s2Tag">Instant AI Model Generation</span>
-</div>
-<h3 class="step-title" data-i18n="s2Title">Upload Content</h3>
-<p class="step-desc" data-i18n="s2Desc">
-The educator or student uploads a study chapter PDF, and Aula AI converts static text and diagrams into an interactive 3D model displayed on the classroom screen.
-</p>
-<div class="tag-grid">
-<span class="tag-item" data-i18n="s2T1">PDF Study Chapter Upload</span>
-<span class="tag-item" data-i18n="s2T2">AI 3D Conversion</span>
-<span class="tag-item" data-i18n="s2T3">Real-time Visualization</span>
-</div>
-<div class="interactive-badge-bar">
-<svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
-<span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
-</div>
-</div>
-<div class="media-container">
-<div class="scene-overlay-top">
-<div class="pill-indicator"><span></span> Aula AI • Step 02</div>
-<div class="badge-3d-mode">3D INTERACTIVE</div>
-</div>
-<div class="interactive-3d-scene" data-step="2">
-<img src="step2.png" alt="Upload Content" onerror="imgError(this, 'step2.png')" />
-<div class="img-fallback">
-<span data-i18n="missingImg">Image file needed in repo:</span>
-<code>step2.png</code>
-</div>
-</div>
-<div class="scene-control-bar">
-<div class="control-label">
-<svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
-<span data-i18n="rotateLabel">Rotate 3D Scene</span>
-</div>
-<div class="control-slider-container">
-<input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="2" />
-</div>
-<button class="btn-reset-view" data-step="2" data-i18n="reset">Reset View</button>
-</div>
-</div>
-</article>
-​<!-- STEP 03 -->
-<article class="step-card" id="step-3">
-<div class="info-col">
-<div class="step-badge-row">
-<span class="step-num">03</span>
-<span class="step-tagline" data-i18n="s3Tag">Distraction-Free Environment</span>
-</div>
-<h3 class="step-title" data-i18n="s3Title">Focus Mode</h3>
-<p class="step-desc" data-i18n="s3Desc">
-Once the session begins, Focus Mode automatically engages on the student's phone, temporarily blocking distracting applications while syncing classroom session tasks.
-</p>
-<div class="tag-grid">
-<span class="tag-item" data-i18n="s3T1">App Distraction Lock</span>
-<span class="tag-item" data-i18n="s3T2">Session Engagement Sync</span>
-<span class="tag-item" data-i18n="s3T3">Increased Active Attention</span>
-</div>
-<div class="interactive-badge-bar">
-<svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
-<span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
-</div>
-</div>
-<div class="media-container">
-<div class="scene-overlay-top">
-<div class="pill-indicator"><span></span> Aula AI • Step 03</div>
-<div class="badge-3d-mode">3D INTERACTIVE</div>
-</div>
-<div class="interactive-3d-scene" data-step="3">
-<img src="step3.png" alt="Focus Mode" onerror="imgError(this, 'step3.png')" />
-<div class="img-fallback">
-<span data-i18n="missingImg">Image file needed in repo:</span>
-<code>step3.png</code>
-</div>
-</div>
-<div class="scene-control-bar">
-<div class="control-label">
-<svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
-<span data-i18n="rotateLabel">Rotate 3D Scene</span>
-</div>
-<div class="control-slider-container">
-<input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="3" />
-</div>
-<button class="btn-reset-view" data-step="3" data-i18n="reset">Reset View</button>
-</div>
-</div>
-</article>
-​<!-- STEP 04 -->
-<article class="step-card" id="step-4">
-<div class="info-col">
-<div class="step-badge-row">
-<span class="step-num">04</span>
-<span class="step-tagline" data-i18n="s4Tag">Exploration & Voice Learning</span>
-</div>
-<h3 class="step-title" data-i18n="s4Title">3D Interaction & AI Tutor</h3>
-<p class="step-desc" data-i18n="s4Desc">
-Students rotate, zoom, and dissect the 3D model on the display while conversing directly with an AI voice tutor to answer conceptual questions in real time.
-</p>
-<div class="tag-grid">
-<span class="tag-item" data-i18n="s4T1">3D Spatial Manipulation</span>
-<span class="tag-item" data-i18n="s4T2">Conversational AI Tutor</span>
-<span class="tag-item" data-i18n="s4T3">Real-time Explanations</span>
-</div>
-<div class="interactive-badge-bar">
-<svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
-<span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
-</div>
-</div>
-<div class="media-container">
-<div class="scene-overlay-top">
-<div class="pill-indicator"><span></span> Aula AI • Step 04</div>
-<div class="badge-3d-mode">3D INTERACTIVE</div>
-</div>
-<div class="interactive-3d-scene" data-step="4">
-<img src="step4.png" alt="3D Interaction" onerror="imgError(this, 'step4.png')" />
-<div class="img-fallback">
-<span data-i18n="missingImg">Image file needed in repo:</span>
-<code>step4.png</code>
-</div>
-</div>
-<div class="scene-control-bar">
-<div class="control-label">
-<svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
-<span data-i18n="rotateLabel">Rotate 3D Scene</span>
-</div>
-<div class="control-slider-container">
-<input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="4" />
-</div>
-<button class="btn-reset-view" data-step="4" data-i18n="reset">Reset View</button>
-</div>
-</div>
-</article>
-​<!-- STEP 05 -->
-<article class="step-card" id="step-5">
-<div class="info-col">
-<div class="step-badge-row">
-<span class="step-num">05</span>
-<span class="step-tagline" data-i18n="s5Tag">Conceptual Mastery Testing</span>
-</div>
-<h3 class="step-title" data-i18n="s5Title">Advanced Assessment</h3>
-<p class="step-desc" data-i18n="s5Desc">
-Concept-driven interactive quizzes evaluate genuine understanding of the topic rather than short-term memorization, giving instant visual feedback on progress.
-</p>
-<div class="tag-grid">
-<span class="tag-item" data-i18n="s5T1">Conceptual Quizzing</span>
-<span class="tag-item" data-i18n="s5T2">Immediate Visual Score</span>
-<span class="tag-item" data-i18n="s5T3">Skill Gap Diagnosis</span>
-</div>
-<div class="interactive-badge-bar">
-<svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
-<span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
-</div>
-</div>
-<div class="media-container">
-<div class="scene-overlay-top">
-<div class="pill-indicator"><span></span> Aula AI • Step 05</div>
-<div class="badge-3d-mode">3D INTERACTIVE</div>
-</div>
-<div class="interactive-3d-scene" data-step="5">
-<img src="step5.png" alt="Advanced Assessment" onerror="imgError(this, 'step5.png')" />
-<div class="img-fallback">
-<span data-i18n="missingImg">Image file needed in repo:</span>
-<code>step5.png</code>
-</div>
-</div>
-<div class="scene-control-bar">
-<div class="control-label">
-<svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
-<span data-i18n="rotateLabel">Rotate 3D Scene</span>
-</div>
-<div class="control-slider-container">
-<input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="5" />
-</div>
-<button class="btn-reset-view" data-step="5" data-i18n="reset">Reset View</button>
-</div>
-</div>
-</article>
-​<!-- STEP 06 -->
-<article class="step-card" id="step-6">
-<div class="info-col">
-<div class="step-badge-row">
-<span class="step-num">06</span>
-<span class="step-tagline" data-i18n="s6Tag">Continuous Cloud Progress</span>
-</div>
-<h3 class="step-title" data-i18n="s6Title">Save Learning Journey</h3>
-<p class="step-desc" data-i18n="s6Desc">
-Every session summary, completion metric, milestone, and achievement badge is synced to the student's cloud profile for anytime revision and progress tracking.
-</p>
-<div class="tag-grid">
-<span class="tag-item" data-i18n="s6T1">Cloud History Sync</span>
-<span class="tag-item" data-i18n="s6T2">Milestone Badges</span>
-<span class="tag-item" data-i18n="s6T3">Continuous Analytics</span>
-</div>
-<div class="interactive-badge-bar">
-<svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
-<span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
-</div>
-</div>
-<div class="media-container">
-<div class="scene-overlay-top">
-<div class="pill-indicator"><span></span> Aula AI • Step 06</div>
-<div class="badge-3d-mode">3D INTERACTIVE</div>
-</div>
-<div class="interactive-3d-scene" data-step="6">
-<img src="step6.png" alt="Save Learning Journey" onerror="imgError(this, 'step6.png')" />
-<div class="img-fallback">
-<span data-i18n="missingImg">Image file needed in repo:</span>
-<code>step6.png</code>
-</div>
-</div>
-<div class="scene-control-bar">
-<div class="control-label">
-<svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
-<span data-i18n="rotateLabel">Rotate 3D Scene</span>
-</div>
-<div class="control-slider-container">
-<input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="6" />
-</div>
-<button class="btn-reset-view" data-step="6" data-i18n="reset">Reset View</button>
-</div>
-</div>
-</article>
-​</main>
-​<!-- About Section -->
-<section class="about-section" id="about">
-<div class="about-card">
-<div class="about-grid">
-<div class="about-left">
-<span data-i18n="aboutLabel">About Aula AI</span>
-<h2 data-i18n="aboutTitle">Reimagining Classroom Interaction</h2>
-<p data-i18n="aboutDesc">
-Aula AI is an EdTech SaaS platform founded in Oman that bridges classroom smart screens with student mobile devices. We transform static curriculum into focused, 3D, AI-guided learning environments without requiring expensive AR/VR hardware.
-</p>
-</div>
-<div class="pillars-container">
-<div class="pillar-card">
-<h3 data-i18n="p1Title">Hardware-Agnostic</h3>
-<p data-i18n="p1Desc">Works on existing classroom displays and student smartphones—no costly specialized devices required.</p>
-</div>
-<div class="pillar-card">
-<h3 data-i18n="p2Title">AI 3D Integration</h3>
-<p data-i18n="p2Desc">Converts standard textbook PDFs into interactive 3D assets supported by an intelligent voice tutor.</p>
-</div>
-<div class="pillar-card">
-<h3 data-i18n="p3Title">Focus & Mastery</h3>
-<p data-i18n="p3Desc">Active phone distraction locking combined with conceptual assessments and cloud-saved student progress.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-​<!-- Footer -->
-<footer>
-<p data-i18n="footerText">© 2026 Aula AI — Interactive EdTech & AI Classroom Platform. Built in Oman.</p>
-</footer>
-​<script>
-const translations = {
-en: {
-tagline: "AI & 3D Smart Classroom SaaS • Built in Oman",
-navAbout: "About Company",
-heroBadge: "Interactive 6-Step MVP Showcase",
-heroTitle: "Aula AI Classroom Experience",
-heroSubtitle: "Explore how Aula AI connects smart displays and student devices into an interactive, distraction-free 3D learning journey.",
-dragHint: "Drag scene or use slider below to rotate view",
-rotateLabel: "Rotate 3D Scene",
-reset: "Reset View",
-missingImg: "Image file needed in repo:",
-s1Tag: "Instant Classroom Authentication",
-s1Title: "Smart Entry",
-s1Desc: "The student scans the QR code displayed on the classroom smart screen with their smartphone to log in instantly using their academic ID—eliminating manual attendance delays.",
-s1T1: "1-Second QR Scan",
-s1T2: "Academic ID Sync",
-s1T3: "Zero Password Friction",
-s2Tag: "Instant AI Model Generation",
-s2Title: "Upload Content",
-s2Desc: "The educator or student uploads a study chapter PDF, and Aula AI converts static text and diagrams into an interactive 3D model displayed on the classroom screen.",
-s2T1: "PDF Study Chapter Upload",
-s2T2: "AI 3D Conversion",
-s2T3: "Real-time Visualization",
-s3Tag: "Distraction-Free Environment",
-s3Title: "Focus Mode",
-s3Desc: "Once the session begins, Focus Mode automatically engages on the student's phone, temporarily blocking distracting applications while syncing classroom session tasks.",
-s3T1: "App Distraction Lock",
-s3T2: "Session Engagement Sync",
-s3T3: "Increased Active Attention",
-s4Tag: "Exploration & Voice Learning",
-s4Title: "3D Interaction & AI Tutor",
-s4Desc: "Students rotate, zoom, and dissect the 3D model on the display while conversing directly with an AI voice tutor to answer conceptual questions in real time.",
-s4T1: "3D Spatial Manipulation",
-s4T2: "Conversational AI Tutor",
-s4T3: "Real-time Explanations",
-s5Tag: "Conceptual Mastery Testing",
-s5Title: "Advanced Assessment",
-s5Desc: "Concept-driven interactive quizzes evaluate genuine understanding of the topic rather than short-term memorization, giving instant visual feedback on progress.",
-s5T1: "Conceptual Quizzing",
-s5T2: "Immediate Visual Score",
-s5T3: "Skill Gap Diagnosis",
-s6Tag: "Continuous Cloud Progress",
-s6Title: "Save Learning Journey",
-s6Desc: "Every session summary, completion metric, milestone, and achievement badge is synced to the student's cloud profile for anytime revision and progress tracking.",
-s6T1: "Cloud History Sync",
-s6T2: "Milestone Badges",
-s6T3: "Continuous Analytics",
-aboutLabel: "About Aula AI",
-aboutTitle: "Reimagining Classroom Interaction",
-aboutDesc: "Aula AI is an EdTech SaaS platform founded in Oman that bridges classroom smart screens with student mobile devices. We transform static curriculum into focused, 3D, AI-guided learning environments without requiring expensive AR/VR hardware.",
-p1Title: "Hardware-Agnostic",
-p1Desc: "Works on existing classroom displays and student smartphones—no costly specialized devices required.",
-p2Title: "AI 3D Integration",
-p2Desc: "Converts standard textbook PDFs into interactive 3D assets supported by an intelligent voice tutor.",
-p3Title: "Built for Focus & Mastery",
-p3Desc: "Active phone distraction locking combined with conceptual assessments and cloud-saved student progress.",
-footerText: "© 2026 Aula AI — Interactive EdTech & AI Classroom Platform. Built in Oman."
-},
-ar: {
-tagline: "منصة التعليم التفاعلي والذكاء الاصطناعي • صُنع في عُمان",
-navAbout: "عن الشركة",
-heroBadge: "عرض تفاعلي لـ 6 خطوات للنموذج الأولي",
-heroTitle: "تجربة التعلم مع Aula AI",
-heroSubtitle: "استكشف كيف تربط Aula AI الشاشات الذكية وأجهزة الطلاب في رحلة تعلم تفاعلية ثلاثية الأبعاد وخالية من المشتتات.",
-dragHint: "اسحب المشهد أو استخدم الشريط بالأسفل لتدوير العرض",
-rotateLabel: "تدوير المشهد ثلاثي الأبعاد",
-reset: "إعادة ضبط",
-missingImg: "ملف الصورة مطلوب في المستودع:",
-s1Tag: "تسجيل دخول فوري داخل الفصل",
-s1Title: "الولوج الذكي (Smart Entry)",
-s1Desc: "يمسح الطالب رمز QR المعروض على شاشة الفصل الذكية بهاتفه لتسجيل الدخول الفوري بالمعرف الأكاديمي—مما يلغي تأخير تسجيل الحضور اليدوي.",
-s1T1: "مسح QR خلال ثانية واحدة",
-s1T2: "مزامنة المعرف الأكاديمي",
-s1T3: "دون تعقيد كلمات المرور",
-s2Tag: "توليد فوري للمجسمات ثلاثية الأبعاد",
-s2Title: "إرفاق المحتوى (Upload Content)",
-s2Desc: "يرفع المعلم أو الطالب ملف الدرس (PDF)، فتحوّل Aula AI النصوص والرسومات الثابتة إلى مجسم تفاعلي ثلاثي الأبعاد يُعرض على الشاشة.",
-s2T1: "رفع ملفات الدرس PDF",
-s2T2: "تحويل 3D بالذكاء الاصطناعي",
-s2T3: "عرض فوري في الفصل",
-s3Tag: "بيئة تعلم خالية من المشتتات",
-s3Title: "وضع التركيز (Focus Mode)",
-s3Desc: "بمجرد بدء الحصة، يتفعّل وضع التركيز تلقائياً على هاتف الطالب ليحجب التطبيقات المشتتة مؤقتاً مع مزامنة مهام الجلسة الدراسية.",
-s3T1: "حجب تشتيت التطبيقات",
-s3T2: "مزامنة تفاعل الجلسة",
-s3T3: "زيادة التركيز النشط",
-s4Tag: "استكشاف وتعلّم بالصوت",
-s4Title: "التفاعل ثلاثي الأبعاد والمعلم الذكي",
-s4Desc: "يقوم الطلاب بتدوير وتكبير وتفصيل المجسم ثلاثي الأبعاد على الشاشة مع التحدث مباشرة إلى المعلم الصوتي الذكي للإجابة عن المفاهيم فوراً.",
-s4T1: "تحريك وتدوير مجسم 3D",
-s4T2: "معلم صوتي ذكي تفاعلي",
-s4T3: "توضيحات فورية في الحصة",
-s5Tag: "اختبار الفهم المفاهيمي",
-s5Title: "التقييم المتقدم (Advanced Assessment)",
-s5Desc: "اختبارات تفاعلية تقيس الاستيعاب الحقيقي للمفاهيم بدلاً من الحفظ المؤقت للاختبارات، مع تقديم تقييم مرئي فوري لمستوى الأداء.",
-s5T1: "تقييم قائم على الفهم",
-s5T2: "نتيجة مرئية فورية",
-s5T3: "تشخيص فجوات المعرفة",
-s6Tag: "متابعة التقدم السحابي المستمر",
-s6Title: "حفظ رحلة التعلم (Save Learning Journey)",
-s6Desc: "يُحفظ ملخص كل جلسة، ونسب الإنجاز، والمعالم، وشارات التقدم تلقائياً في حساب الطالب السحابي للمراجعة والمتابعة في أي وقت.",
-s6T1: "مزامنة التاريخ السحابي",
-s6T2: "شارات ومعالم الإنجاز",
-s6T3: "تحليلات تقدم مستمرة",
-aboutLabel: "عن شركة Aula AI",
-aboutTitle: "إعادة ابتكار التفاعل داخل الفصول الدراسية",
-aboutDesc: "Aula AI هي منصة تقنية تعليمية (EdTech SaaS) تأسست في عُمان تربط شاشات الفصول الذكية بأجهزة الطلاب المحمولة. نحول المناهج الثابتة إلى بيئات تعلم تفاعلية ثلاثية الأبعاد مدعومة بالذكاء الاصطناعي دون الحاجة لأجهزة واقع افتراضي مكلفة.",
-p1Title: "لا تتطلب أجهزة خاصة",
-p1Desc: "تعمل على شاشات الفصول وأجهزة الطلاب المتوفرة بالفعل—دون الحاجة لنظارات أو معامل مكلفة.",
-p2Title: "ذكاء اصطناعي ومجسمات 3D",
-p2Desc: "تحوّل ملفات PDF الدراسية إلى مجسمات تفاعلية مدعومة بمعلم صوتي ذكي.",
-p3Title: "تركيز وإتقان حقيقي",
-p3Desc: "حجب مشتتات الهاتف مع تقييم قائم على الفهم ومتابعة سحابية مستمرة لكل طالب.",
-footerText: "© 2026 Aula AI — منصة التعليم التفاعلي والذكاء الاصطناعي. صُنع في عُمان."
-}
-};
-​let currentLang = 'en';
-​function toggleLanguage() {
-currentLang = currentLang === 'en' ? 'ar' : 'en';
-document.documentElement.lang = currentLang;
-document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-document.querySelector('.btn-lang').textContent = currentLang === 'en' ? 'عربي' : 'EN';
-​document.querySelectorAll('[data-i18n]').forEach(el => {
-const key = el.getAttribute('data-i18n');
-if (translations[currentLang][key]) {
-el.textContent = translations[currentLang][key];
-}
-});
-}
-​function imgError(img, filename) {
-img.style.display = 'none';
-const fallback = img.nextElementSibling;
-if (fallback) fallback.style.display = 'flex';
-}
-​// 3D Interactive Mouse/Touch Rotation & Sliders
-document.querySelectorAll('.step-card').forEach(card => {
-const scene = card.querySelector('.interactive-3d-scene');
-const img = scene.querySelector('img');
-const slider = card.querySelector('.scene-slider');
-const resetBtn = card.querySelector('.btn-reset-view');
-​let isDragging = false;
-let startX = 0;
-let currentRotation = 0;
-​function updateRotation(deg) {
-currentRotation = Math.max(-30, Math.min(30, deg));
-img.style.transform = rotateY(${currentRotation}deg) scale(1.05);
-slider.value = currentRotation;
-}
-​// Slider Control
-slider.addEventListener('input', (e) => {
-updateRotation(parseFloat(e.target.value));
-});
-​// Drag Rotation
-scene.addEventListener('mousedown', (e) => {
-isDragging = true;
-startX = e.clientX;
-scene.style.transition = 'none';
-img.style.transition = 'none';
-});
-​window.addEventListener('mousemove', (e) => {
-if (!isDragging) return;
-const deltaX = e.clientX - startX;
-startX = e.clientX;
-updateRotation(currentRotation + deltaX * 0.4);
-});
-​window.addEventListener('mouseup', () => {
-if (isDragging) {
-isDragging = false;
-img.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1)';
-}
-});
-​// Touch Support
-scene.addEventListener('touchstart', (e) => {
-isDragging = true;
-startX = e.touches[0].clientX;
-img.style.transition = 'none';
-});
-​scene.addEventListener('touchmove', (e) => {
-if (!isDragging) return;
-const deltaX = e.touches[0].clientX - startX;
-startX = e.touches[0].clientX;
-updateRotation(currentRotation + deltaX * 0.4);
-});
-​scene.addEventListener('touchend', () => {
-isDragging = false;
-img.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1)';
-});
-​// Reset Button
-resetBtn.addEventListener('click', () => {
-updateRotation(0);
-});
-});
-​// Active Navigation Highlighting
-const navLinks = document.querySelectorAll('.nav-steps a');
-const sections = document.querySelectorAll('.step-card');
-​window.addEventListener('scroll', () => {
-let current = '';
-sections.forEach(section => {
-const top = section.offsetTop - 120;
-if (pageYOffset >= top) {
-current = section.getAttribute('id');
-}
-});
-​navLinks.forEach(link => {
-link.classList.remove('active');
-if (link.getAttribute('href').includes(current)) {
-link.classList.add('active');
-}
-});
-});
-</script>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="brand-info">
+          <h1>Aula AI <span class="badge-mvp">ALPHA</span></h1>
+          <span data-i18n="tagline">AI & 3D Smart Classroom SaaS • Built in Oman</span>
+        </div>
+      </a>
+
+      <nav class="nav-steps">
+        <a href="#step-1" class="active">01</a>
+        <a href="#step-2">02</a>
+        <a href="#step-3">03</a>
+        <a href="#step-4">04</a>
+        <a href="#step-5">05</a>
+        <a href="#step-6">06</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#about" class="btn-nav" data-i18n="navAbout">About Company</a>
+        <button class="btn-lang" onclick="toggleLanguage()">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-badge" data-i18n="heroBadge">Interactive 6-Step MVP Showcase</div>
+    <h2 data-i18n="heroTitle">Aula AI Classroom Experience</h2>
+    <p data-i18n="heroSubtitle">Explore how Aula AI connects smart displays and student devices into an interactive, distraction-free 3D learning journey.</p>
+  </section>
+
+  <!-- Main Steps Showcase -->
+  <main class="showcase-container">
+
+    <!-- STEP 01 -->
+    <article class="step-card" id="step-1">
+      <div class="info-col">
+        <div class="step-badge-row">
+          <span class="step-num">01</span>
+          <span class="step-tagline" data-i18n="s1Tag">Instant Classroom Authentication</span>
+        </div>
+        <h3 class="step-title" data-i18n="s1Title">Smart Entry</h3>
+        <p class="step-desc" data-i18n="s1Desc">
+          The student scans the QR code displayed on the classroom smart screen with their smartphone to log in instantly using their academic ID—eliminating manual attendance delays.
+        </p>
+        <div class="tag-grid">
+          <span class="tag-item" data-i18n="s1T1">1-Second QR Scan</span>
+          <span class="tag-item" data-i18n="s1T2">Academic ID Sync</span>
+          <span class="tag-item" data-i18n="s1T3">Zero Password Friction</span>
+        </div>
+        <div class="interactive-badge-bar">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+          <span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
+        </div>
+      </div>
+      <div class="media-container">
+        <div class="scene-overlay-top">
+          <div class="pill-indicator"><span></span> Aula AI • Step 01</div>
+          <div class="badge-3d-mode">3D INTERACTIVE</div>
+        </div>
+        <div class="interactive-3d-scene" data-step="1">
+          <img src="step1.png" alt="Smart Entry" onerror="imgError(this, 'step1.png')" />
+          <div class="img-fallback">
+            <span data-i18n="missingImg">Image file needed in repo:</span>
+            <code>step1.png</code>
+          </div>
+        </div>
+        <div class="scene-control-bar">
+          <div class="control-label">
+            <svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
+            <span data-i18n="rotateLabel">Rotate 3D Scene</span>
+          </div>
+          <div class="control-slider-container">
+            <input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="1" />
+          </div>
+          <button class="btn-reset-view" data-step="1" data-i18n="reset">Reset View</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- STEP 02 -->
+    <article class="step-card" id="step-2">
+      <div class="info-col">
+        <div class="step-badge-row">
+          <span class="step-num">02</span>
+          <span class="step-tagline" data-i18n="s2Tag">Instant AI Model Generation</span>
+        </div>
+        <h3 class="step-title" data-i18n="s2Title">Upload Content</h3>
+        <p class="step-desc" data-i18n="s2Desc">
+          The educator or student uploads a study chapter PDF, and Aula AI converts static text and diagrams into an interactive 3D model displayed on the classroom screen.
+        </p>
+        <div class="tag-grid">
+          <span class="tag-item" data-i18n="s2T1">PDF Study Chapter Upload</span>
+          <span class="tag-item" data-i18n="s2T2">AI 3D Conversion</span>
+          <span class="tag-item" data-i18n="s2T3">Real-time Visualization</span>
+        </div>
+        <div class="interactive-badge-bar">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+          <span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
+        </div>
+      </div>
+      <div class="media-container">
+        <div class="scene-overlay-top">
+          <div class="pill-indicator"><span></span> Aula AI • Step 02</div>
+          <div class="badge-3d-mode">3D INTERACTIVE</div>
+        </div>
+        <div class="interactive-3d-scene" data-step="2">
+          <img src="step2.png" alt="Upload Content" onerror="imgError(this, 'step2.png')" />
+          <div class="img-fallback">
+            <span data-i18n="missingImg">Image file needed in repo:</span>
+            <code>step2.png</code>
+          </div>
+        </div>
+        <div class="scene-control-bar">
+          <div class="control-label">
+            <svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
+            <span data-i18n="rotateLabel">Rotate 3D Scene</span>
+          </div>
+          <div class="control-slider-container">
+            <input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="2" />
+          </div>
+          <button class="btn-reset-view" data-step="2" data-i18n="reset">Reset View</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- STEP 03 -->
+    <article class="step-card" id="step-3">
+      <div class="info-col">
+        <div class="step-badge-row">
+          <span class="step-num">03</span>
+          <span class="step-tagline" data-i18n="s3Tag">Distraction-Free Environment</span>
+        </div>
+        <h3 class="step-title" data-i18n="s3Title">Focus Mode</h3>
+        <p class="step-desc" data-i18n="s3Desc">
+          Once the session begins, Focus Mode automatically engages on the student's phone, temporarily blocking distracting applications while syncing classroom session tasks.
+        </p>
+        <div class="tag-grid">
+          <span class="tag-item" data-i18n="s3T1">App Distraction Lock</span>
+          <span class="tag-item" data-i18n="s3T2">Session Engagement Sync</span>
+          <span class="tag-item" data-i18n="s3T3">Increased Active Attention</span>
+        </div>
+        <div class="interactive-badge-bar">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+          <span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
+        </div>
+      </div>
+      <div class="media-container">
+        <div class="scene-overlay-top">
+          <div class="pill-indicator"><span></span> Aula AI • Step 03</div>
+          <div class="badge-3d-mode">3D INTERACTIVE</div>
+        </div>
+        <div class="interactive-3d-scene" data-step="3">
+          <img src="step3.png" alt="Focus Mode" onerror="imgError(this, 'step3.png')" />
+          <div class="img-fallback">
+            <span data-i18n="missingImg">Image file needed in repo:</span>
+            <code>step3.png</code>
+          </div>
+        </div>
+        <div class="scene-control-bar">
+          <div class="control-label">
+            <svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
+            <span data-i18n="rotateLabel">Rotate 3D Scene</span>
+          </div>
+          <div class="control-slider-container">
+            <input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="3" />
+          </div>
+          <button class="btn-reset-view" data-step="3" data-i18n="reset">Reset View</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- STEP 04 -->
+    <article class="step-card" id="step-4">
+      <div class="info-col">
+        <div class="step-badge-row">
+          <span class="step-num">04</span>
+          <span class="step-tagline" data-i18n="s4Tag">Exploration & Voice Learning</span>
+        </div>
+        <h3 class="step-title" data-i18n="s4Title">3D Interaction & AI Tutor</h3>
+        <p class="step-desc" data-i18n="s4Desc">
+          Students rotate, zoom, and dissect the 3D model on the display while conversing directly with an AI voice tutor to answer conceptual questions in real time.
+        </p>
+        <div class="tag-grid">
+          <span class="tag-item" data-i18n="s4T1">3D Spatial Manipulation</span>
+          <span class="tag-item" data-i18n="s4T2">Conversational AI Tutor</span>
+          <span class="tag-item" data-i18n="s4T3">Real-time Explanations</span>
+        </div>
+        <div class="interactive-badge-bar">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+          <span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
+        </div>
+      </div>
+      <div class="media-container">
+        <div class="scene-overlay-top">
+          <div class="pill-indicator"><span></span> Aula AI • Step 04</div>
+          <div class="badge-3d-mode">3D INTERACTIVE</div>
+        </div>
+        <div class="interactive-3d-scene" data-step="4">
+          <img src="step4.png" alt="3D Interaction" onerror="imgError(this, 'step4.png')" />
+          <div class="img-fallback">
+            <span data-i18n="missingImg">Image file needed in repo:</span>
+            <code>step4.png</code>
+          </div>
+        </div>
+        <div class="scene-control-bar">
+          <div class="control-label">
+            <svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
+            <span data-i18n="rotateLabel">Rotate 3D Scene</span>
+          </div>
+          <div class="control-slider-container">
+            <input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="4" />
+          </div>
+          <button class="btn-reset-view" data-step="4" data-i18n="reset">Reset View</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- STEP 05 -->
+    <article class="step-card" id="step-5">
+      <div class="info-col">
+        <div class="step-badge-row">
+          <span class="step-num">05</span>
+          <span class="step-tagline" data-i18n="s5Tag">Conceptual Mastery Testing</span>
+        </div>
+        <h3 class="step-title" data-i18n="s5Title">Advanced Assessment</h3>
+        <p class="step-desc" data-i18n="s5Desc">
+          Concept-driven interactive quizzes evaluate genuine understanding of the topic rather than short-term memorization, giving instant visual feedback on progress.
+        </p>
+        <div class="tag-grid">
+          <span class="tag-item" data-i18n="s5T1">Conceptual Quizzing</span>
+          <span class="tag-item" data-i18n="s5T2">Immediate Visual Score</span>
+          <span class="tag-item" data-i18n="s5T3">Skill Gap Diagnosis</span>
+        </div>
+        <div class="interactive-badge-bar">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+          <span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
+        </div>
+      </div>
+      <div class="media-container">
+        <div class="scene-overlay-top">
+          <div class="pill-indicator"><span></span> Aula AI • Step 05</div>
+          <div class="badge-3d-mode">3D INTERACTIVE</div>
+        </div>
+        <div class="interactive-3d-scene" data-step="5">
+          <img src="step5.png" alt="Advanced Assessment" onerror="imgError(this, 'step5.png')" />
+          <div class="img-fallback">
+            <span data-i18n="missingImg">Image file needed in repo:</span>
+            <code>step5.png</code>
+          </div>
+        </div>
+        <div class="scene-control-bar">
+          <div class="control-label">
+            <svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
+            <span data-i18n="rotateLabel">Rotate 3D Scene</span>
+          </div>
+          <div class="control-slider-container">
+            <input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="5" />
+          </div>
+          <button class="btn-reset-view" data-step="5" data-i18n="reset">Reset View</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- STEP 06 -->
+    <article class="step-card" id="step-6">
+      <div class="info-col">
+        <div class="step-badge-row">
+          <span class="step-num">06</span>
+          <span class="step-tagline" data-i18n="s6Tag">Continuous Cloud Progress</span>
+        </div>
+        <h3 class="step-title" data-i18n="s6Title">Save Learning Journey</h3>
+        <p class="step-desc" data-i18n="s6Desc">
+          Every session summary, completion metric, milestone, and achievement badge is synced to the student's cloud profile for anytime revision and progress tracking.
+        </p>
+        <div class="tag-grid">
+          <span class="tag-item" data-i18n="s6T1">Cloud History Sync</span>
+          <span class="tag-item" data-i18n="s6T2">Milestone Badges</span>
+          <span class="tag-item" data-i18n="s6T3">Continuous Analytics</span>
+        </div>
+        <div class="interactive-badge-bar">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+          <span data-i18n="dragHint">Drag scene or use slider below to rotate view</span>
+        </div>
+      </div>
+      <div class="media-container">
+        <div class="scene-overlay-top">
+          <div class="pill-indicator"><span></span> Aula AI • Step 06</div>
+          <div class="badge-3d-mode">3D INTERACTIVE</div>
+        </div>
+        <div class="interactive-3d-scene" data-step="6">
+          <img src="step6.png" alt="Save Learning Journey" onerror="imgError(this, 'step6.png')" />
+          <div class="img-fallback">
+            <span data-i18n="missingImg">Image file needed in repo:</span>
+            <code>step6.png</code>
+          </div>
+        </div>
+        <div class="scene-control-bar">
+          <div class="control-label">
+            <svg style="width:12px; height:12px; color:var(--primary);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 4H12"/></svg>
+            <span data-i18n="rotateLabel">Rotate 3D Scene</span>
+          </div>
+          <div class="control-slider-container">
+            <input type="range" min="-30" max="30" value="0" class="scene-slider" data-step="6" />
+          </div>
+          <button class="btn-reset-view" data-step="6" data-i18n="reset">Reset View</button>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-card">
+      <div class="about-grid">
+        <div class="about-left">
+          <span data-i18n="aboutLabel">About Aula AI</span>
+          <h2 data-i18n="aboutTitle">Reimagining Classroom Interaction</h2>
+          <p data-i18n="aboutDesc">
+            Aula AI is an EdTech SaaS platform founded in Oman that bridges classroom smart screens with student mobile devices. We transform static curriculum into focused, 3D, AI-guided learning environments without requiring expensive AR/VR hardware.
+          </p>
+        </div>
+        <div class="pillars-container">
+          <div class="pillar-card">
+            <h3 data-i18n="p1Title">Hardware-Agnostic</h3>
+            <p data-i18n="p1Desc">Works on existing classroom displays and student smartphones—no costly specialized devices required.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p2Title">AI 3D Integration</h3>
+            <p data-i18n="p2Desc">Converts standard textbook PDFs into interactive 3D assets supported by an intelligent voice tutor.</p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p3Title">Focus & Mastery</h3>
+            <p data-i18n="p3Desc">Active phone distraction locking combined with conceptual assessments and cloud-saved student progress.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p data-i18n="footerText">© 2026 Aula AI — Interactive EdTech & AI Classroom Platform. Built in Oman.</p>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        tagline: "AI & 3D Smart Classroom SaaS • Built in Oman",
+        navAbout: "About Company",
+        heroBadge: "Interactive 6-Step MVP Showcase",
+        heroTitle: "Aula AI Classroom Experience",
+        heroSubtitle: "Explore how Aula AI connects smart displays and student devices into an interactive, distraction-free 3D learning journey.",
+        dragHint: "Drag scene or use slider below to rotate view",
+        rotateLabel: "Rotate 3D Scene",
+        reset: "Reset View",
+        missingImg: "Image file needed in repo:",
+        s1Tag: "Instant Classroom Authentication",
+        s1Title: "Smart Entry",
+        s1Desc: "The student scans the QR code displayed on the classroom smart screen with their smartphone to log in instantly using their academic ID—eliminating manual attendance delays.",
+        s1T1: "1-Second QR Scan",
+        s1T2: "Academic ID Sync",
+        s1T3: "Zero Password Friction",
+        s2Tag: "Instant AI Model Generation",
+        s2Title: "Upload Content",
+        s2Desc: "The educator or student uploads a study chapter PDF, and Aula AI converts static text and diagrams into an interactive 3D model displayed on the classroom screen.",
+        s2T1: "PDF Study Chapter Upload",
+        s2T2: "AI 3D Conversion",
+        s2T3: "Real-time Visualization",
+        s3Tag: "Distraction-Free Environment",
+        s3Title: "Focus Mode",
+        s3Desc: "Once the session begins, Focus Mode automatically engages on the student's phone, temporarily blocking distracting applications while syncing classroom session tasks.",
+        s3T1: "App Distraction Lock",
+        s3T2: "Session Engagement Sync",
+        s3T3: "Increased Active Attention",
+        s4Tag: "Exploration & Voice Learning",
+        s4Title: "3D Interaction & AI Tutor",
+        s4Desc: "Students rotate, zoom, and dissect the 3D model on the display while conversing directly with an AI voice tutor to answer conceptual questions in real time.",
+        s4T1: "3D Spatial Manipulation",
+        s4T2: "Conversational AI Tutor",
+        s4T3: "Real-time Explanations",
+        s5Tag: "Conceptual Mastery Testing",
+        s5Title: "Advanced Assessment",
+        s5Desc: "Concept-driven interactive quizzes evaluate genuine understanding of the topic rather than short-term memorization, giving instant visual feedback on progress.",
+        s5T1: "Conceptual Quizzing",
+        s5T2: "Immediate Visual Score",
+        s5T3: "Skill Gap Diagnosis",
+        s6Tag: "Continuous Cloud Progress",
+        s6Title: "Save Learning Journey",
+        s6Desc: "Every session summary, completion metric, milestone, and achievement badge is synced to the student's cloud profile for anytime revision and progress tracking.",
+        s6T1: "Cloud History Sync",
+        s6T2: "Milestone Badges",
+        s6T3: "Continuous Analytics",
+        aboutLabel: "About Aula AI",
+        aboutTitle: "Reimagining Classroom Interaction",
+        aboutDesc: "Aula AI is an EdTech SaaS platform founded in Oman that bridges classroom smart screens with student mobile devices. We transform static curriculum into focused, 3D, AI-guided learning environments without requiring expensive AR/VR hardware.",
+        p1Title: "Hardware-Agnostic",
+        p1Desc: "Works on existing classroom displays and student smartphones—no costly specialized devices required.",
+        p2Title: "AI 3D Integration",
+        p2Desc: "Converts standard textbook PDFs into interactive 3D assets supported by an intelligent voice tutor.",
+        p3Title: "Built for Focus & Mastery",
+        p3Desc: "Active phone distraction locking combined with conceptual assessments and cloud-saved student progress.",
+        footerText: "© 2026 Aula AI — Interactive EdTech & AI Classroom Platform. Built in Oman."
+      },
+      ar: {
+        tagline: "منصة التعليم التفاعلي والذكاء الاصطناعي • صُنع في عُمان",
+        navAbout: "عن الشركة",
+        heroBadge: "عرض تفاعلي لـ 6 خطوات للنموذج الأولي",
+        heroTitle: "تجربة التعلم مع Aula AI",
+        heroSubtitle: "استكشف كيف تربط Aula AI الشاشات الذكية وأجهزة الطلاب في رحلة تعلم تفاعلية ثلاثية الأبعاد وخالية من المشتتات.",
+        dragHint: "اسحب المشهد أو استخدم الشريط بالأسفل لتدوير العرض",
+        rotateLabel: "تدوير المشهد ثلاثي الأبعاد",
+        reset: "إعادة ضبط",
+        missingImg: "ملف الصورة مطلوب في المستودع:",
+        s1Tag: "تسجيل دخول فوري داخل الفصل",
+        s1Title: "الولوج الذكي (Smart Entry)",
+        s1Desc: "يمسح الطالب رمز QR المعروض على شاشة الفصل الذكية بهاتفه لتسجيل الدخول الفوري بالمعرف الأكاديمي—مما يلغي تأخير تسجيل الحضور اليدوي.",
+        s1T1: "مسح QR خلال ثانية واحدة",
+        s1T2: "مزامنة المعرف الأكاديمي",
+        s1T3: "دون تعقيد كلمات المرور",
+        s2Tag: "توليد فوري للمجسمات ثلاثية الأبعاد",
+        s2Title: "إرفاق المحتوى (Upload Content)",
+        s2Desc: "يرفع المعلم أو الطالب ملف الدرس (PDF)، فتحوّل Aula AI النصوص والرسومات الثابتة إلى مجسم تفاعلي ثلاثي الأبعاد يُعرض على الشاشة.",
+        s2T1: "رفع ملفات الدرس PDF",
+        s2T2: "تحويل 3D بالذكاء الاصطناعي",
+        s2T3: "عرض فوري في الفصل",
+        s3Tag: "بيئة تعلم خالية من المشتتات",
+        s3Title: "وضع التركيز (Focus Mode)",
+        s3Desc: "بمجرد بدء الحصة، يتفعّل وضع التركيز تلقائياً على هاتف الطالب ليحجب التطبيقات المشتتة مؤقتاً مع مزامنة مهام الجلسة الدراسية.",
+        s3T1: "حجب تشتيت التطبيقات",
+        s3T2: "مزامنة تفاعل الجلسة",
+        s3T3: "زيادة التركيز النشط",
+        s4Tag: "استكشاف وتعلّم بالصوت",
+        s4Title: "التفاعل ثلاثي الأبعاد والمعلم الذكي",
+        s4Desc: "يقوم الطلاب بتدوير وتكبير وتفصيل المجسم ثلاثي الأبعاد على الشاشة مع التحدث مباشرة إلى المعلم الصوتي الذكي للإجابة عن المفاهيم فوراً.",
+        s4T1: "تحريك وتدوير مجسم 3D",
+        s4T2: "معلم صوتي ذكي تفاعلي",
+        s4T3: "توضيحات فورية في الحصة",
+        s5Tag: "اختبار الفهم المفاهيمي",
+        s5Title: "التقييم المتقدم (Advanced Assessment)",
+        s5Desc: "اختبارات تفاعلية تقيس الاستيعاب الحقيقي للمفاهيم بدلاً من الحفظ المؤقت للاختبارات، مع تقديم تقييم مرئي فوري لمستوى الأداء.",
+        s5T1: "تقييم قائم على الفهم",
+        s5T2: "نتيجة مرئية فورية",
+        s5T3: "تشخيص فجوات المعرفة",
+        s6Tag: "متابعة التقدم السحابي المستمر",
+        s6Title: "حفظ رحلة التعلم (Save Learning Journey)",
+        s6Desc: "يُحفظ ملخص كل جلسة، ونسب الإنجاز، والمعالم، وشارات التقدم تلقائياً في حساب الطالب السحابي للمراجعة والمتابعة في أي وقت.",
+        s6T1: "مزامنة التاريخ السحابي",
+        s6T2: "شارات ومعالم الإنجاز",
+        s6T3: "تحليلات تقدم مستمرة",
+        aboutLabel: "عن شركة Aula AI",
+        aboutTitle: "إعادة ابتكار التفاعل داخل الفصول الدراسية",
+        aboutDesc: "Aula AI هي منصة تقنية تعليمية (EdTech SaaS) تأسست في عُمان تربط شاشات الفصول الذكية بأجهزة الطلاب المحمولة. نحول المناهج الثابتة إلى بيئات تعلم تفاعلية ثلاثية الأبعاد مدعومة بالذكاء الاصطناعي دون الحاجة لأجهزة واقع افتراضي مكلفة.",
+        p1Title: "لا تتطلب أجهزة خاصة",
+        p1Desc: "تعمل على شاشات الفصول وأجهزة الطلاب المتوفرة بالفعل—دون الحاجة لنظارات أو معامل مكلفة.",
+        p2Title: "ذكاء اصطناعي ومجسمات 3D",
+        p2Desc: "تحوّل ملفات PDF الدراسية إلى مجسمات تفاعلية مدعومة بمعلم صوتي ذكي.",
+        p3Title: "تركيز وإتقان حقيقي",
+        p3Desc: "حجب مشتتات الهاتف مع تقييم قائم على الفهم ومتابعة سحابية مستمرة لكل طالب.",
+        footerText: "© 2026 Aula AI — منصة التعليم التفاعلي والذكاء الاصطناعي. صُنع في عُمان."
+      }
+    };
+
+    let currentLang = 'en';
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelector('.btn-lang').textContent = currentLang === 'en' ? 'عربي' : 'EN';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) {
+          el.textContent = translations[currentLang][key];
+        }
+      });
+    }
+
+    function imgError(img, filename) {
+      img.style.display = 'none';
+      const fallback = img.nextElementSibling;
+      if (fallback) fallback.style.display = 'flex';
+    }
+
+    // 3D Interactive Mouse/Touch Rotation & Sliders
+    document.querySelectorAll('.step-card').forEach(card => {
+      const scene = card.querySelector('.interactive-3d-scene');
+      const img = scene.querySelector('img');
+      const slider = card.querySelector('.scene-slider');
+      const resetBtn = card.querySelector('.btn-reset-view');
+
+      let isDragging = false;
+      let startX = 0;
+      let currentRotation = 0;
+
+      function updateRotation(deg) {
+        currentRotation = Math.max(-30, Math.min(30, deg));
+        img.style.transform = `rotateY(${currentRotation}deg) scale(1.05)`;
+        slider.value = currentRotation;
+      }
+
+      slider.addEventListener('input', (e) => {
+        updateRotation(parseFloat(e.target.value));
+      });
+
+      scene.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        startX = e.clientX;
+        scene.style.transition = 'none';
+        img.style.transition = 'none';
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        const deltaX = e.clientX - startX;
+        startX = e.clientX;
+        updateRotation(currentRotation + deltaX * 0.4);
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (isDragging) {
+          isDragging = false;
+          img.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1)';
+        }
+      });
+
+      scene.addEventListener('touchstart', (e) => {
+        isDragging = true;
+        startX = e.touches[0].clientX;
+        img.style.transition = 'none';
+      });
+
+      scene.addEventListener('touchmove', (e) => {
+        if (!isDragging) return;
+        const deltaX = e.touches[0].clientX - startX;
+        startX = e.touches[0].clientX;
+        updateRotation(currentRotation + deltaX * 0.4);
+      });
+
+      scene.addEventListener('touchend', () => {
+        isDragging = false;
+        img.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1)';
+      });
+
+      resetBtn.addEventListener('click', () => {
+        updateRotation(0);
+      });
+    });
+
+    // Active Navigation Highlighting
+    const navLinks = document.querySelectorAll('.nav-steps a');
+    const sections = document.querySelectorAll('.step-card');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const top = section.offsetTop - 120;
+        if (pageYOffset >= top) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
 </body>
 </html>
